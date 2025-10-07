@@ -4,6 +4,8 @@ Empowering Communities for Smarter Water Usage
 
 The Water Footprint Calculator is a React Native application designed to help users and farmers make informed decisions about water usage. With innovative features and a user-friendly interface, the app promotes sustainability by providing actionable insights into water footprints.
 
+![Screenshot](/pullguard-frontend/docs/Screenshot.png)
+
 🚀 Features
 
 🌱 For Everyone
